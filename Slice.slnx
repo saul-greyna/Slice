@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="Slice.csproj" />
+  <Project Path="src/Slice.Api/Slice.Api.csproj" />
+  <Project Path="src/Slice.Application/Slice.Application.csproj" />
+  <Project Path="src/Slice.Contracts/Slice.Contracts.csproj" />
+  <Project Path="src/Slice.Domain/Slice.Domain.csproj" />
+  <Project Path="src/Slice.Infrastructure/Slice.Infrastructure.csproj" />
+  <Project Path="src/Slice.Web/Slice.Web.csproj" />
+  <Project Path="tests/Slice.Tests/Slice.Tests.csproj" />
 </Solution>
