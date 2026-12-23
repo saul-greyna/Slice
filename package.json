@@ -1,0 +1,25 @@
+{
+  "name": "slice",
+  "version": "1.0.0",
+  "description": "Sistema FoodPOS, solución `Slice`. Actualmente implementa el módulo de gestión de productos y categorías (backend, API y administración web), el menú público del cliente con carrito local y el alta de pedidos persistidos con su checkout.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IEVN1001-23002685/Slice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/IEVN1001-23002685/Slice/issues"
+  },
+  "homepage": "https://github.com/IEVN1001-23002685/Slice#readme"
+}
